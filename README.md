@@ -25,7 +25,7 @@ Design decisions live in [docs/adr](docs/adr/).
 ## Contact
 
 Report bugs and request features in [GitHub Issues](https://github.com/P4suta/aozora-flavored-markdown/issues).
-For private inquiries or questions about more than one project, email [hi@yasunobu.dev](mailto:hi@yasunobu.dev).
+For general questions, private inquiries, or questions about more than one project, email [hi@yasunobu.dev](mailto:hi@yasunobu.dev).
 Follow the [security policy](SECURITY.md) to report a vulnerability.
 
 ## License
