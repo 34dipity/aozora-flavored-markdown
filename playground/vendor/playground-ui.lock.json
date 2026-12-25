@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "state": "locked",
-  "upstreamRepository": "https://github.com/P4suta/aozora",
+  "upstreamRepository": "https://github.com/34dipity/aozora",
   "upstreamCommit": "a761a921cf66dd026b0cda28474bc78aeeecdd79",
   "upstreamRepositoryTree": "3f0c6367a4b7fc4600eda9945cdf69489b3f178c",
   "upstreamPackagePath": "playground-ui",

@@ -18,10 +18,7 @@
 - [ ] Updated `CHANGELOG.md` under `[Unreleased]` (or stated why it
       doesn't need a changelog entry).
 - [ ] Commit messages follow Conventional Commits.
-- [ ] If this adds a new 青空文庫 notation: filed it in the sibling
-      [`P4suta/aozora`](https://github.com/P4suta/aozora) repo first
-      (ADR-0010); aozora-md-side follow-up is usually a one-line mapping in
-      `aozora_flavored_markdown::ir` plus a test.
+- [ ] If this adds a new 青空文庫 notation: filed it in the sibling [`34dipity/aozora`](https://github.com/34dipity/aozora) repo first (ADR-0010); aozora-md-side follow-up is usually a one-line mapping in `aozora_flavored_markdown::ir` plus a test.
 - [ ] If this changes the renderer-emitted class set: styled it in both
       `crates/aozora-flavored-markdown/theme/` files (`aozora-md-horizontal.css`
       / `aozora-md-vertical.css`). `classes::all()` derives itself.

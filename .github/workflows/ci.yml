@@ -51,7 +51,7 @@ jobs:
           echo "commit=$commit" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
-          repository: P4suta/aozora
+          repository: 34dipity/aozora
           ref: ${{ steps.playground-ui-lock.outputs.commit }}
           path: .upstream-aozora
           fetch-depth: 1
@@ -118,9 +118,6 @@ jobs:
           exit 1
       - run: echo "ci-success"
 
-  # The one status check branch protection requires,
-  # named the same in every P4suta repository.
-  # It passes only when every job it needs succeeded or was skipped.
   required:
     name: required
     if: always()

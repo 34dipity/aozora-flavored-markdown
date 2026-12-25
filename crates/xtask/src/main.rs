@@ -1,8 +1,5 @@
-//! Workspace automation: every task the `Justfile` or CI invokes that is not
-//! a direct cargo call. `--help` lists the sub-commands.
-//!
-//! Aozora parser / corpus concerns live in the sibling `P4suta/aozora` repo
-//! (ADR-0010), along with their refresh sub-commands.
+//! Workspace automation: every task the `Justfile` or CI invokes that is not a direct cargo call.
+//! `--help` lists the sub-commands.
 
 #![forbid(unsafe_code)]
 #![allow(

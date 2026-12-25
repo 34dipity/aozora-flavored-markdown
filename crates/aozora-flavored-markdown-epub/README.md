@@ -1,10 +1,10 @@
 # aozora-flavored-markdown-epub
 
-[![crates.io](https://img.shields.io/crates/v/aozora-flavored-markdown-epub?label=crates.io)](https://crates.io/crates/aozora-flavored-markdown-epub) [![docs.rs](https://img.shields.io/docsrs/aozora-flavored-markdown-epub?label=docs.rs)](https://docs.rs/aozora-flavored-markdown-epub) [![license](https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue)](https://github.com/P4suta/aozora-flavored-markdown/blob/main/LICENSE-APACHE) [![msrv](https://img.shields.io/badge/rust-1.96%2B-orange)](https://github.com/P4suta/aozora-flavored-markdown/blob/main/rust-toolchain.toml)
+[![crates.io](https://img.shields.io/crates/v/aozora-flavored-markdown-epub?label=crates.io)](https://crates.io/crates/aozora-flavored-markdown-epub) [![docs.rs](https://img.shields.io/docsrs/aozora-flavored-markdown-epub?label=docs.rs)](https://docs.rs/aozora-flavored-markdown-epub) [![license](https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue)](https://github.com/34dipity/aozora-flavored-markdown/blob/main/LICENSE-APACHE) [![msrv](https://img.shields.io/badge/rust-1.96%2B-orange)](https://github.com/34dipity/aozora-flavored-markdown/blob/main/rust-toolchain.toml)
 
 Turn a directory of **Aozora Flavored Markdown** chapters into an [EPUB 3.3](https://www.w3.org/TR/epub-33/) package: one `.epub` file, ready for a reading system, with vertical writing (縦書き) and Aozora Bunko (青空文庫) typography — ruby, bouten, 縦中横 — carried through.
 
-The EPUB is assembled directly rather than by shelling out to a converter, so there is no runtime process dependency ([ADR-0019](https://github.com/P4suta/aozora-flavored-markdown/blob/main/docs/adr/0019-epub-generation-is-hand-rolled-not-via-pandoc.md)).
+The EPUB is assembled directly rather than by shelling out to a converter, so there is no runtime process dependency ([ADR-0019](https://github.com/34dipity/aozora-flavored-markdown/blob/main/docs/adr/0019-epub-generation-is-hand-rolled-not-via-pandoc.md)).
 
 ## Install
 
@@ -70,9 +70,9 @@ Those diagnostics are the renderer's own types, re-exported here rather than cop
 An explicit `spine = []`, a rooted/parent path, a symlink that resolves outside the manuscript root, or a character XML 1.0 cannot represent is a refusal with a phase-specific diagnostic code.
 Literal TAB/LF/CR in metadata attributes are preserved as numeric character references.
 
-The chapter stylesheet is the canonical `aozora-md-*` theme published by the [`aozora-flavored-markdown`](https://crates.io/crates/aozora-flavored-markdown) crate's `theme` feature, so the classes the renderer emits and the CSS that styles them cannot drift apart ([ADR-0020](https://github.com/P4suta/aozora-flavored-markdown/blob/main/docs/adr/0020-canonicalise-aozora-md-css-at-the-next-aozora-bump.md)).
+The chapter stylesheet is the canonical `aozora-md-*` theme published by the [`aozora-flavored-markdown`](https://crates.io/crates/aozora-flavored-markdown) crate's `theme` feature, so the classes the renderer emits and the CSS that styles them cannot drift apart ([ADR-0020](https://github.com/34dipity/aozora-flavored-markdown/blob/main/docs/adr/0020-canonicalise-aozora-md-css-at-the-next-aozora-bump.md)).
 
-A complete manuscript is in [`examples/sample/`](https://github.com/P4suta/aozora-flavored-markdown/tree/main/crates/aozora-flavored-markdown-epub/examples/sample).
+A complete manuscript is in [`examples/sample/`](https://github.com/34dipity/aozora-flavored-markdown/tree/main/crates/aozora-flavored-markdown-epub/examples/sample).
 
 ## Related crates
 
@@ -81,10 +81,10 @@ A complete manuscript is in [`examples/sample/`](https://github.com/P4suta/aozor
 | [`aozora-flavored-markdown-epub-cli`](https://crates.io/crates/aozora-flavored-markdown-epub-cli) | the `aozora-flavored-markdown-epub` command |
 | [`aozora-flavored-markdown`](https://crates.io/crates/aozora-flavored-markdown) | the dialect's parser and HTML renderer |
 
-See the [project contacts](https://github.com/P4suta/aozora-flavored-markdown#contact) for bug reports, feature requests, and private inquiries.
+See the [project contacts](https://github.com/34dipity/aozora-flavored-markdown#contact) for bug reports, feature requests, and private inquiries.
 
 ## License
 
-Dual-licensed under [Apache-2.0](https://github.com/P4suta/aozora-flavored-markdown/blob/main/LICENSE-APACHE) OR [MIT](https://github.com/P4suta/aozora-flavored-markdown/blob/main/LICENSE-MIT),
+Dual-licensed under [Apache-2.0](https://github.com/34dipity/aozora-flavored-markdown/blob/main/LICENSE-APACHE) OR [MIT](https://github.com/34dipity/aozora-flavored-markdown/blob/main/LICENSE-MIT),
 at your option.
 See `NOTICE` for the third-party attribution index.

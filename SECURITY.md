@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 To report a vulnerability, email [security@yasunobu.dev](mailto:security@yasunobu.dev) with the subject `[aozora-flavored-markdown security] <short summary>`.
-You can also use [GitHub's private reporting form](https://github.com/P4suta/aozora-flavored-markdown/security/advisories/new).
+You can also use [GitHub's private reporting form](https://github.com/34dipity/aozora-flavored-markdown/security/advisories/new).
 Keep vulnerability details out of public issues.
 
 Include the shortest input that reproduces, the version or commit, and whether the issue is reachable from untrusted input.

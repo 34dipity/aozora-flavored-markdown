@@ -1,9 +1,9 @@
 # GitHub auto-requests these reviewers on PRs. Single-maintainer project.
-* @P4suta
+* @34dipity
 
 # Surfaces that always need maintainer review.
-/docs/adr/            @P4suta
-/crates/aozora-flavored-markdown/ @P4suta
-/.github/workflows/   @P4suta
-/mise.toml            @P4suta
-/mise.lock            @P4suta
+/docs/adr/            @34dipity
+/crates/aozora-flavored-markdown/ @34dipity
+/.github/workflows/   @34dipity
+/mise.toml            @34dipity
+/mise.lock            @34dipity

@@ -103,7 +103,6 @@ function offlineSpectrumFonts(): Plugin {
   };
 }
 
-// Served at https://p4suta.github.io/aozora-flavored-markdown/playground/ in production.
 // During `vite dev` we mount at root so assets resolve cleanly without
 // the path prefix the GitHub Pages deploy demands.
 //

@@ -1,6 +1,6 @@
 # aozora-flavored-markdown
 
-[![crates.io](https://img.shields.io/crates/v/aozora-flavored-markdown?label=crates.io)](https://crates.io/crates/aozora-flavored-markdown) [![docs.rs](https://img.shields.io/docsrs/aozora-flavored-markdown?label=docs.rs)](https://docs.rs/aozora-flavored-markdown) [![license](https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue)](https://github.com/P4suta/aozora-flavored-markdown/blob/main/LICENSE-APACHE) [![msrv](https://img.shields.io/badge/rust-1.96%2B-orange)](https://github.com/P4suta/aozora-flavored-markdown/blob/main/rust-toolchain.toml)
+[![crates.io](https://img.shields.io/crates/v/aozora-flavored-markdown?label=crates.io)](https://crates.io/crates/aozora-flavored-markdown) [![docs.rs](https://img.shields.io/docsrs/aozora-flavored-markdown?label=docs.rs)](https://docs.rs/aozora-flavored-markdown) [![license](https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue)](https://github.com/34dipity/aozora-flavored-markdown/blob/main/LICENSE-APACHE) [![msrv](https://img.shields.io/badge/rust-1.96%2B-orange)](https://github.com/34dipity/aozora-flavored-markdown/blob/main/rust-toolchain.toml)
 
 The parser and HTML renderer for **Aozora Flavored Markdown**: a Markdown dialect, modelled after [GFM](https://github.github.com/gfm/), that layers Aozora Bunko (青空文庫) typography — ruby, bouten, 縦中横, `［＃…］` annotations, gaiji, accent decomposition — on top of CommonMark + GFM.
 
@@ -18,7 +18,7 @@ One reservation is left, and it is about input no CommonMark document has: the f
 The file extension stays `.md`.
 
 None of these claims is a promise.
-The conformance runners in [`src/conformance.rs`](https://github.com/P4suta/aozora-flavored-markdown/blob/main/crates/aozora-flavored-markdown/src/conformance.rs) render both spec corpora through those exact constructors — its `expected` is the list of 13, each entry naming the authority that supersedes the fixture and pinning what this crate renders instead — and [`tests/render_commonmark_superset.rs`](https://github.com/P4suta/aozora-flavored-markdown/blob/main/crates/aozora-flavored-markdown/tests/render_commonmark_superset.rs) sweeps the same corpora through the dialect and holds the claim above.
+The conformance runners in [`src/conformance.rs`](https://github.com/34dipity/aozora-flavored-markdown/blob/main/crates/aozora-flavored-markdown/src/conformance.rs) render both spec corpora through those exact constructors — its `expected` is the list of 13, each entry naming the authority that supersedes the fixture and pinning what this crate renders instead — and [`tests/render_commonmark_superset.rs`](https://github.com/34dipity/aozora-flavored-markdown/blob/main/crates/aozora-flavored-markdown/tests/render_commonmark_superset.rs) sweeps the same corpora through the dialect and holds the claim above.
 `cargo test -p aozora-flavored-markdown` is the proof.
 
 ```text
@@ -66,8 +66,8 @@ assert!(html.contains("<ruby>"));
 ［＃ここで字下げ終わり］
 ```
 
-Try it in the [playground](https://p4suta.github.io/aozora-flavored-markdown/playground/).
-Rule rows remain CommonMark at every width: a long `-` or `=` row directly under prose is a setext underline, not an Aozora decorative separator ([ADR-0027](https://github.com/P4suta/aozora-flavored-markdown/blob/main/docs/adr/0027-commonmark-owns-rule-rows-at-every-width.md)).
+Try it in the [playground](https://34dipity.github.io/aozora-flavored-markdown/playground/).
+Rule rows remain CommonMark at every width: a long `-` or `=` row directly under prose is a setext underline, not an Aozora decorative separator ([ADR-0027](https://github.com/34dipity/aozora-flavored-markdown/blob/main/docs/adr/0027-commonmark-owns-rule-rows-at-every-width.md)).
 
 ## Entry points
 
@@ -91,13 +91,13 @@ Every feature is off by default; a consumer that renders HTML and nothing else p
 | `miette` | `Diagnostic::bind_source` and `SourceBoundDiagnostic`, which bind a validated byte span to its exact source (the graphical renderer remains a binary's choice) |
 | `tsify` | TypeScript declarations for the IR, derived from the Rust types |
 
-The rendered HTML carries stable `aozora-md-*` CSS classes, enumerated by [`classes::all`](https://docs.rs/aozora-flavored-markdown/latest/aozora_flavored_markdown/classes/fn.all.html) and specified by [ADR-0011](https://github.com/P4suta/aozora-flavored-markdown/blob/main/docs/adr/0011-brand-boundary-css-class-rewrite.md).
+The rendered HTML carries stable `aozora-md-*` CSS classes, enumerated by [`classes::all`](https://docs.rs/aozora-flavored-markdown/latest/aozora_flavored_markdown/classes/fn.all.html) and specified by [ADR-0011](https://github.com/34dipity/aozora-flavored-markdown/blob/main/docs/adr/0011-brand-boundary-css-class-rewrite.md).
 
 ## Guarantees
 
 - **Aozora Bunko compatibility target** — every notation listed at <https://www.aozora.gr.jp/annotation/> parses, and no unconsumed `［＃` marker reaches the rendered HTML.
-- **Zero parse-time hooks** in comrak — it is an unmodified crates.io dependency ([ADR-0024](https://github.com/P4suta/aozora-flavored-markdown/blob/main/docs/adr/0024-depend-on-crates-io-comrak.md)).
-  青空文庫 recognition lives in the sibling [`aozora`](https://crates.io/crates/aozora) crate and is spliced into the comrak AST here ([ADR-0021](https://github.com/P4suta/aozora-flavored-markdown/blob/main/docs/adr/0021-aozora-boundary-is-the-public-surface.md)).
+- **Zero parse-time hooks** in comrak — it is an unmodified crates.io dependency ([ADR-0024](https://github.com/34dipity/aozora-flavored-markdown/blob/main/docs/adr/0024-depend-on-crates-io-comrak.md)).
+  青空文庫 recognition lives in the sibling [`aozora`](https://crates.io/crates/aozora) crate and is spliced into the comrak AST here ([ADR-0021](https://github.com/34dipity/aozora-flavored-markdown/blob/main/docs/adr/0021-aozora-boundary-is-the-public-surface.md)).
 
 ## Related crates
 
@@ -107,12 +107,12 @@ The rendered HTML carries stable `aozora-md-*` CSS classes, enumerated by [`clas
 | [`aozora-flavored-markdown-epub`](https://crates.io/crates/aozora-flavored-markdown-epub) | EPUB3 packaging for a manuscript directory |
 | [`aozora`](https://crates.io/crates/aozora) | the pure 青空文庫記法 parser this crate composes |
 
-Full API documentation is on [docs.rs](https://docs.rs/aozora-flavored-markdown); runnable snippets live under [`examples/`](https://github.com/P4suta/aozora-flavored-markdown/tree/main/crates/aozora-flavored-markdown/examples).
+Full API documentation is on [docs.rs](https://docs.rs/aozora-flavored-markdown); runnable snippets live under [`examples/`](https://github.com/34dipity/aozora-flavored-markdown/tree/main/crates/aozora-flavored-markdown/examples).
 
-See the [project contacts](https://github.com/P4suta/aozora-flavored-markdown#contact) for bug reports, feature requests, and private inquiries.
+See the [project contacts](https://github.com/34dipity/aozora-flavored-markdown#contact) for bug reports, feature requests, and private inquiries.
 
 ## License
 
-Dual-licensed under [Apache-2.0](https://github.com/P4suta/aozora-flavored-markdown/blob/main/LICENSE-APACHE) OR [MIT](https://github.com/P4suta/aozora-flavored-markdown/blob/main/LICENSE-MIT),
+Dual-licensed under [Apache-2.0](https://github.com/34dipity/aozora-flavored-markdown/blob/main/LICENSE-APACHE) OR [MIT](https://github.com/34dipity/aozora-flavored-markdown/blob/main/LICENSE-MIT),
 at your option.
 See `NOTICE` for the third-party attribution index.

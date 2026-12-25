@@ -353,7 +353,7 @@ test.describe('desktop authoring workspace', () => {
       aboutDialog.getByRole('link', { name: 'Repository' }),
     ).toHaveAttribute(
       'href',
-      'https://github.com/P4suta/aozora-flavored-markdown',
+      'https://github.com/34dipity/aozora-flavored-markdown',
     );
     await expectNoAxeViolations(page);
   });
@@ -771,11 +771,11 @@ test.describe('boot compatibility and production policy', () => {
     );
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       'href',
-      'https://p4suta.github.io/aozora-flavored-markdown/playground/',
+      'https://34dipity.github.io/aozora-flavored-markdown/playground/',
     );
     await expect(page.locator('meta[property="og:url"]')).toHaveAttribute(
       'content',
-      'https://p4suta.github.io/aozora-flavored-markdown/playground/',
+      'https://34dipity.github.io/aozora-flavored-markdown/playground/',
     );
     await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
       'content',

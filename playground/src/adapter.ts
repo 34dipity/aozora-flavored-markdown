@@ -147,7 +147,7 @@ const guide: PlaygroundGuide = {
         ja: '青空文庫記法の詳細は仕様書を参照してください。',
         en: 'See the specification for full Aozora notation details.',
       },
-      href: 'https://p4suta.github.io/aozora-notation-spec/',
+      href: 'https://34dipity.github.io/aozora-notation-spec/',
     },
   ],
 };
@@ -171,7 +171,7 @@ export const afmPlaygroundAdapter: PlaygroundAdapter = {
       ja: 'CommonMark + GFM + 青空文庫記法',
       en: 'CommonMark + GFM + Aozora Bunko notation',
     },
-    repositoryUrl: 'https://github.com/P4suta/aozora-flavored-markdown',
+    repositoryUrl: 'https://github.com/34dipity/aozora-flavored-markdown',
     engineVersion: wasmPackage.version,
   },
   samples: playgroundSamples,
