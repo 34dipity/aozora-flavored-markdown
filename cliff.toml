@@ -62,5 +62,5 @@ topo_order     = false
 sort_commits   = "newest"
 
 [remote.github]
-owner = "P4suta"
+owner = "34dipity"
 repo  = "aozora-flavored-markdown"

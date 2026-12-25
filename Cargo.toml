@@ -18,9 +18,9 @@ edition       = "2024"
 rust-version  = "1.96.0"
 license       = "Apache-2.0 OR MIT"
 description   = "Aozora Flavored Markdown: CommonMark/GFM + 青空文庫記法 integrated dialect built on the aozora parser"
-repository    = "https://github.com/P4suta/aozora-flavored-markdown"
-homepage      = "https://p4suta.github.io/aozora-flavored-markdown/"
-documentation = "https://p4suta.github.io/aozora-flavored-markdown/api/"
+repository    = "https://github.com/34dipity/aozora-flavored-markdown"
+homepage      = "https://34dipity.github.io/aozora-flavored-markdown/"
+documentation = "https://34dipity.github.io/aozora-flavored-markdown/api/"
 authors       = ["aozora-flavored-markdown contributors"]
 # No `readme` here on purpose. An inherited one is resolved against the
 # WORKSPACE root, so `readme.workspace = true` put THIS file — the repository
