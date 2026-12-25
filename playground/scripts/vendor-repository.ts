@@ -1,4 +1,4 @@
-export const UPSTREAM_REPOSITORY = 'https://github.com/P4suta/aozora';
+export const UPSTREAM_REPOSITORY = 'https://github.com/34dipity/aozora';
 
 export function normalizeRepository(remote: string): string {
   return remote

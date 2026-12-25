@@ -8,10 +8,10 @@ import {
 
 describe('canonical playground UI repository identity', () => {
   it.each([
-    'git@github.com:P4suta/aozora.git',
-    'ssh://git@github.com/P4suta/aozora.git',
-    'https://github.com/P4suta/aozora',
-    'https://github.com/P4suta/aozora.git',
+    'git@github.com:34dipity/aozora.git',
+    'ssh://git@github.com/34dipity/aozora.git',
+    'https://github.com/34dipity/aozora',
+    'https://github.com/34dipity/aozora.git',
   ])('normalizes %s', (remote) => {
     expect(normalizeRepository(remote)).toBe(UPSTREAM_REPOSITORY);
     expect(() => assertCanonicalRepository(remote)).not.toThrow();
@@ -22,4 +22,8 @@ describe('canonical playground UI repository identity', () => {
       assertCanonicalRepository('git@github.com:someone-else/aozora.git'),
     ).toThrow(`canonical playground-ui must come from ${UPSTREAM_REPOSITORY}`);
   });
+});
+
+it('names the upstream repository of the current account', () => {
+  expect(UPSTREAM_REPOSITORY).toBe('https://github.com/34dipity/aozora');
 });
