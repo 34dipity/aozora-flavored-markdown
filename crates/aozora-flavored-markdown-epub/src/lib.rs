@@ -5,7 +5,7 @@
 //!
 //! [EPUB 3.3]: https://www.w3.org/TR/epub-33/
 
-#![doc(html_logo_url = "https://github.com/P4suta/aozora-flavored-markdown-epub")]
+#![doc(html_logo_url = "https://github.com/34dipity/aozora-flavored-markdown-epub")]
 #![forbid(unsafe_code)]
 
 // This crate's README carries the `build` call a reader copies first, so it is
