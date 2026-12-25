@@ -1,9 +1,7 @@
 # Contributing to aozora-flavored-markdown
 
-This repository is the Markdown ↔ Aozora composition layer. New 青空文庫
-notation starts in the sibling
-[`P4suta/aozora`](https://github.com/P4suta/aozora) parser; a dependency
-update then brings it here.
+This repository is the Markdown ↔ Aozora composition layer.
+New 青空文庫 notation starts in the sibling [`34dipity/aozora`](https://github.com/34dipity/aozora) parser; a dependency update then brings it here.
 
 ## Development environment
 
